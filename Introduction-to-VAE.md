@@ -9,7 +9,7 @@ VAE也是AE（Auto Encoder）因为其模型训练过程中具有AE的结构，�
 ![](https://jaan.io/images/reparametrization.png)
 
 2）概率模型视角
-![](file:///C:/Users/Administrator/Desktop/QQ%E6%88%AA%E5%9B%BE20171019164549.png)
+参考[4]，有很详细的介绍。
 
 
 reference
