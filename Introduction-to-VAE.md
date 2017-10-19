@@ -7,6 +7,6 @@ VAE也是AE（Auto Encoder）因为其模型训练过程中具有AE的结构，�
 
 reference
 
-[1]. 
+[1]. Kingma and Welling. “Auto-Encoding Variational Bayes, International Conference on Learning Representations.” ICLR, 2014.
 
-[2]. 
+[2]. Rezende, Mohamed and Wierstra. “Stochastic back-propagation and variational inference in deep latent Gaussian models.” ICML, 2014
